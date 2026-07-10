@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/house-price-ui/static/css/main.3b71cc2a.css",
-    "main.js": "/house-price-ui/static/js/main.f21d4bd7.js",
+    "main.js": "/house-price-ui/static/js/main.3267e2f1.js",
     "static/js/453.b4e1792e.chunk.js": "/house-price-ui/static/js/453.b4e1792e.chunk.js",
     "index.html": "/house-price-ui/index.html",
     "main.3b71cc2a.css.map": "/house-price-ui/static/css/main.3b71cc2a.css.map",
-    "main.f21d4bd7.js.map": "/house-price-ui/static/js/main.f21d4bd7.js.map",
+    "main.3267e2f1.js.map": "/house-price-ui/static/js/main.3267e2f1.js.map",
     "453.b4e1792e.chunk.js.map": "/house-price-ui/static/js/453.b4e1792e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3b71cc2a.css",
-    "static/js/main.f21d4bd7.js"
+    "static/js/main.3267e2f1.js"
   ]
 }
